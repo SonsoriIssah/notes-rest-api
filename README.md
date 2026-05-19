@@ -175,5 +175,5 @@ Invoke-WebRequest -Uri "http://127.0.0.1:8000/notes/" `
 ## Author
 
 **Issah Sonsori Abdul-Wasiu**  
-BSc Computer Science, KNUST — Class of 2028  
+BSc Computer Science, KNUST, Class of 2028  
 [GitHub](https://github.com/SonsoriIssah) · [LinkedIn](https://linkedin.com/in/SonsoriIssah)
