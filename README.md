@@ -177,3 +177,20 @@ Invoke-WebRequest -Uri "http://127.0.0.1:8000/notes/" `
 **Issah Sonsori Abdul-Wasiu**  
 BSc Computer Science, KNUST, Class of 2028  
 [GitHub](https://github.com/SonsoriIssah) · [LinkedIn](https://linkedin.com/in/SonsoriIssah)
+
+## Running Tests
+
+Install dependencies:
+```bash
+pip install pytest-django
+```
+
+Run all tests:
+```bash
+pytest -v
+```
+
+Run a specific file:
+```bash
+pytest notes/test_notes.py -v
+```
